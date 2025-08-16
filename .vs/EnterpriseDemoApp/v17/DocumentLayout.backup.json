@@ -3,20 +3,40 @@
   "WorkspaceRootPath": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|d:\\learning\\dotnetcore\\enterprisedemoapp\\src\\api\\enterprisedemoapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3DFFA004-1C4C-4231-B5BE-4C8663B55998}|src\\api\\EnterpriseDemoApp.Api\\EnterpriseDemoApp.Api.csproj|solutionrelative:src\\api\\enterprisedemoapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,28 +58,93 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\TestController.cs",
+              "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\TestController.cs",
+              "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:38:26.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:26:42.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:26:40.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:26:39.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Controllers\\UserController.cs",
+              "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T02:40:51.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\appsettings.json",
               "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\appsettings.json",
               "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\appsettings.json",
               "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-08-15T14:42:33.434Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Properties\\launchSettings.json",
@@ -67,31 +152,30 @@
               "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-15T14:41:13.234Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-15T14:41:13.234Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Data\\AppDbContext.cs",
               "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Data\\AppDbContext.cs",
               "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-15T14:41:05.241Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Program.cs",
               "RelativeDocumentMoniker": "src\\api\\EnterpriseDemoApp.Api\\Program.cs",
               "ToolTip": "D:\\Learning\\dotnetcore\\EnterpriseDemoApp\\src\\api\\EnterpriseDemoApp.Api\\Program.cs",
               "RelativeToolTip": "src\\api\\EnterpriseDemoApp.Api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAIwDIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBoAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-15T14:32:28.21Z",
               "EditorCaption": ""
